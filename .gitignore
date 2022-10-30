@@ -1,0 +1,19 @@
+# Local IDE state
+.idea/
+.vscode/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Build helpers
+build/
+dist/
+
+# Environment fragments
+.env
+*.env
+
+# Repository guidance
+AGENTS.md
