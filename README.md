@@ -19,3 +19,17 @@ $ python -m quickvectorops --help
 ```
 
 Then follow the prompts to run `dot`, `blend`, or `series` commands with small fixture files.
+
+## CLI workflow
+
+The CLI wraps the `VectorOps` helper so that I can quickly explore hypotheses:
+
+1. Run `--operation dot` or `--operation blend` with two comma-separated vectors to compare alignment.
+2. Use `--operation normalize` when I just want the unit direction without the noise.
+3. Flip `--pipeline` on to replay a short chain of processors and see how the baseline shifts.
+
+## Architecture notes
+
+- `quickvectorops/core.py` holds the mathematical primitives and will grow as I add more helpers.
+- `quickvectorops/cli.py` keeps the command-line plumbing minimal and the CLI script stateless.
+- Later, tests and docs will live under `tests/` and `docs/`, respectively, to keep track of details.
