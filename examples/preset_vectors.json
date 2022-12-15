@@ -1,0 +1,10 @@
+{
+  "simple_pair": {
+    "baseline": [0.1, 0.9],
+    "comparison": [0.3, 0.7]
+  },
+  "mix_signals": {
+    "baseline": [1.0, -2.0, 0.5],
+    "comparison": [-0.3, 0.6, 2.2]
+  }
+}
